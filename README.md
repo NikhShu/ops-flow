@@ -128,14 +128,19 @@ Already-assigned requests are not reassigned during subsequent runs.
 - Dashboard with agents.
 
 
+![Dashboard](screenshots/Dashboard.png)
+
 - Creating a new request.
 
+![new request](screenshots/new-request.png)
 
 - Running the assignment process.
 
+![process](screenshots/Running-process.png)
 
 - Assigned and unassigned requests with their reasons.
 
+![requests reasons](screenshots/requests-reason.png)
 
 ## Incomplete Items
 
