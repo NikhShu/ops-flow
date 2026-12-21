@@ -5,7 +5,7 @@ A simple request management tool that assigns incoming work to agents based on t
 Features
 
 View agents, skills, and available capacity.
-Create requests with priority, required skill, and effort.
+Create requests with priority, required skill, and effort.
 Automatically assign requests to eligible agents.
 View assigned and unassigned requests.
 Filter requests by priority and assignment status.
