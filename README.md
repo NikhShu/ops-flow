@@ -148,17 +148,19 @@ No known incomplete items.
 
 # Time Spent 
 
+## Development Timeline
+
 | Phase | Activity | Time Spent |
 |---|---|---:|
-| 1–2 | Project setup and data modelling | 50 min |
-| 3 | Database setup and seed data | 45 min |
-| 5 | Assignment engine implementation | 1 hr 10 min |
-| 4 | API development | 55 min |
-| 6 | Dashboard UI development | 1 hr 15 min |
-| 7 | Frontend and backend integration | 45 min |
-| 8–9 | Testing and quality assurance | 1 hr 10 min |
+| 1–2 | Project setup and data modelling | 30 min |
+| 3 | Database setup and seed data | 25 min |
+| 5 | Assignment engine implementation | 45 min |
+| 4 | API development | 35 min |
+| 6 | Dashboard UI development | 50 min |
+| 7 | Frontend and backend integration | 25 min |
+| 8–9 | Testing and quality assurance | 40 min |
 | 10 | Documentation and submission preparation | 50 min |
-| | **Total** | **7 hours** |
+| | **Total** | **5 hours** |
 
 
 
